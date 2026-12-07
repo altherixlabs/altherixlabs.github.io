@@ -794,13 +794,13 @@ def careers():
 # ── PRODUCTS ─────────────────────────────────────────────────────────────────
 # ── LUMEN (shared by products and downloads) ────────────────────────────────
 LUMEN_FEATS = [
-    ("Bibles in your language", "Import any Bible from wordproject.org: Tamil, Hindi, English and many more. Type a reference such as John 3:16, or the book name in your own language, and show it verse by verse with the reference on screen."),
+    ("Bibles in your language", "Import Bibles from wordproject.org, eBible.org (over a thousand translations), Zefania XML or your BibleShow .bib files: Tamil, Hindi, Malayalam, English and many more. Type a reference such as John 3:16, or the book name in your own language, and show two translations at once, one under the other."),
     ("Songs in seconds", "Paste lyrics from anywhere and each verse becomes a slide. Website clutter is removed for you. Search every title and lyric instantly."),
     ("Built for the live moment", "A service list for today, a preview of what comes next, and Space, arrow keys or a presentation clicker to move on. A reused chorus is never duplicated."),
     ("Looks right on any screen", "Themes with colour, gradient, image or looping video backgrounds. Text shrinks to fit and stays sharp from 1080p to 4K."),
     ("Calm when things go wrong", "Black screen, clear text and logo at a keypress. If the projector cable is pulled, the output moves to a window instead of crashing."),
     ("Backed up with your licence", "With a licence, every song is backed up online as you add it. Activate the same licence on a new computer and your songs come back. No account, no tracking, and you can switch it off. You can also back up the whole library to one file."),
-    ("Bring your library", "Import plain text files in bulk, and export to text or JSON whenever you like."),
+    ("Bring your library", "Import songs from PowerPoint slides, with two languages split automatically, or plain text files in bulk. Export to text or JSON whenever you like."),
     ("Two languages on one screen", "Dual Language songs show every slide in two languages, such as Hindi with Hinglish or Tamil with English. Paste both or combine two songs you already have, and switch to either language with one click during the service."),
     ("Lyrics on your live stream", "Streaming to YouTube, Facebook or Instagram with OBS? Lumen puts the words on the stream as a lower third over your cameras, or as the full projector picture, and can switch OBS scenes for you when a song or Bible passage comes up."),
     ("Hindi and Indian languages", "Hindi lyrics display in a bundled Devanagari font on every computer, search works on whole Hindi and Tamil words, and Hindi section tags like [पद 1] and [कोरस] are understood."),
