@@ -480,8 +480,8 @@ PROJECTS = [
 # Installers live in the public releases repo; "latest" links always serve the newest version,
 # so only the version text below changes when a new release is published.
 LUMEN = dict(
-    version="1.6.0",
-    released="7 December 2026",
+    version="2.0.0",
+    released="9 December 2026",
     releases="https://github.com/altherixlabs/lumen-releases/releases",
     mac=dict(file="Altherix-Lumen-mac-universal.dmg", size="234 MB"),
     win=dict(file="Altherix-Lumen-win-x64-setup.exe", size="128 MB"),

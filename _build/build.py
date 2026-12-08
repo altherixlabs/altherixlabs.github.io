@@ -796,7 +796,7 @@ def careers():
 LUMEN_FEATS = [
     ("Bibles in your language", "Import Bibles from wordproject.org, eBible.org (over a thousand translations), Zefania XML or your BibleShow .bib files: Tamil, Hindi, Malayalam, English and many more. Type a reference such as John 3:16, or the book name in your own language, and show two translations at once, one under the other."),
     ("Songs in seconds", "Paste lyrics from anywhere and each verse becomes a slide. Website clutter is removed for you. Search every title and lyric instantly."),
-    ("Built for the live moment", "A service list for today, a preview of what comes next, and Space, arrow keys or a presentation clicker to move on. A reused chorus is never duplicated."),
+    ("Built for the live moment", "A service list with songs and Bible readings in their own tabs, saved to a file to use again or share with another computer. A preview of what comes next, Space, arrow keys or a presentation clicker to move on, and recent verses to go back to one from earlier in the sermon."),
     ("Looks right on any screen", "Themes with colour, gradient, image or looping video backgrounds. Text shrinks to fit and stays sharp from 1080p to 4K."),
     ("Calm when things go wrong", "Black screen, clear text and logo at a keypress. If the projector cable is pulled, the output moves to a window instead of crashing."),
     ("Backed up with your licence", "With a licence, every song is backed up online as you add it. Activate the same licence on a new computer and your songs come back. No account, no tracking, and you can switch it off. You can also back up the whole library to one file."),
@@ -807,7 +807,7 @@ LUMEN_FEATS = [
 ]
 LUMEN_FLOW = [
     ("Add your songs", "Type them, paste them from a website, or import a folder of text files. Tag verses and choruses if you like, and set the order they're sung in."),
-    ("Build today's service", "Add songs to the service list and drag them into order. It's saved, so a restart mid-service loses nothing."),
+    ("Build today's service", "Add songs and Bible readings to the service list and drag them into order. Save it as a file to reuse next week, and favourite the songs you sing most so they stay at the top."),
     ("Choose the look", "Pick a theme for the church, or a different one per song, with your own background image or looping video."),
     ("Run it live", "Space, the arrow keys or a presentation clicker move through each song in sung order, then on to the next song."),
     ("Read the Bible", "Type a reference, or search for a word. Add passages to the service list next to the songs, then show them verse by verse with the same keys."),
